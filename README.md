@@ -1,16 +1,12 @@
 # Colorado Athletics Foundation — coloradoaf.org
 
 Static HTML/CSS/JS charity site built for Google Ad Grants compliance.
-Deploy target: GitHub Pages + Cloudflare. See docs/DEPLOY.md.
+Deploy target: GitHub Pages + Cloudflare. Deploy, design and content notes: private repo `10xequity/coaf-hq`, folder `docs/COAF-site/`.
 
 Structure: 12 HTML pages (shared header/footer pattern), css/styles.css,
 js/main.js, sitemap.xml, robots.txt, CNAME, 404.html.
 Pages are generated from build.py — edit page content there and re-run
 `python3 build.py`, or edit the HTML directly (build.py then becomes stale).
 
-Before launch: work through docs/NEEDS-REAL-DATA.md.
-Hard content rule: "Boomtown Athletics / BTA / FieldhouseUSA" and any
-rent/tenant language must never appear in site copy (private-benefit /
-Ad Grants risk). A grep guard: 
-  grep -riw -E "boomtown|bta|fieldhouse|tenant|landlord" --include="*.html" .
-must return nothing.
+Before launch: work through NEEDS-REAL-DATA.md in that private folder.
+Content rules for site copy: see the private coaf-hq repo.
